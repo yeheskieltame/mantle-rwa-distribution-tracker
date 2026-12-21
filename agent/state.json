@@ -2,9 +2,9 @@
   "NVDAx": {
     "holders": 749,
     "holders_exact": true,
-    "top1_pct": 95.378,
-    "issuer_pct": 95.378,
-    "external_float_pct": 4.622
+    "top1_pct": 95.38,
+    "issuer_pct": 95.38,
+    "external_float_pct": 4.62
   },
   "TSLAx": {
     "holders": 354,
@@ -16,16 +16,16 @@
   "CRCLx": {
     "holders": 354,
     "holders_exact": true,
-    "top1_pct": 95.689,
-    "issuer_pct": 95.689,
-    "external_float_pct": 4.311
+    "top1_pct": 95.681,
+    "issuer_pct": 95.681,
+    "external_float_pct": 4.319
   },
   "GOOGLx": {
     "holders": 127,
     "holders_exact": true,
-    "top1_pct": 92.457,
-    "issuer_pct": 92.457,
-    "external_float_pct": 7.543
+    "top1_pct": 92.449,
+    "issuer_pct": 92.449,
+    "external_float_pct": 7.551
   },
   "COINx": {
     "holders": 42,
