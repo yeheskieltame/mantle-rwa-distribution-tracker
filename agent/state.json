@@ -7,8 +7,8 @@
     "external_float_pct": 4.621
   },
   "TSLAx": {
-    "holders": 200,
-    "holders_exact": false,
+    "holders": 355,
+    "holders_exact": true,
     "top1_pct": 84.406,
     "issuer_pct": 84.406,
     "external_float_pct": 15.594
@@ -16,9 +16,9 @@
   "CRCLx": {
     "holders": 355,
     "holders_exact": true,
-    "top1_pct": 95.661,
-    "issuer_pct": 95.661,
-    "external_float_pct": 4.339
+    "top1_pct": 95.654,
+    "issuer_pct": 95.654,
+    "external_float_pct": 4.346
   },
   "GOOGLx": {
     "holders": 127,
