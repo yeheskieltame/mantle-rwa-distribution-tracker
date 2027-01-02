@@ -16,9 +16,9 @@
   "CRCLx": {
     "holders": 355,
     "holders_exact": true,
-    "top1_pct": 95.647,
-    "issuer_pct": 95.647,
-    "external_float_pct": 4.353
+    "top1_pct": 95.641,
+    "issuer_pct": 95.641,
+    "external_float_pct": 4.359
   },
   "GOOGLx": {
     "holders": 127,
@@ -28,7 +28,7 @@
     "external_float_pct": 7.551
   },
   "COINx": {
-    "holders": 42,
+    "holders": 43,
     "holders_exact": true,
     "top1_pct": 97.623,
     "issuer_pct": 97.623,
